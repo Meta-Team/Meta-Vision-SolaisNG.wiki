@@ -96,7 +96,7 @@ sudo ninja install
 ```
 
 ## Install {fmt}
-{fmt} is a C++ library that was added to C++23 standard implementation for `std::format`, but it also works on earlier versions of C++. To install it on your machine, you must build it from source, follow instructions on this [page](https://fmt.dev/latest/usage.html#building-the-library).
+{fmt} is a C++ library that was added to C++20 standard implementation for `std::format`, but it also works on earlier versions of C++. To install it on your machine, you must build it from source, follow instructions on this [page](https://fmt.dev/latest/usage.html#building-the-library).
 
 Example Shell Commands (⚠️may not work on your machine, think before executing):
 ```shell
