@@ -91,4 +91,26 @@ cmake  ../opencv-4.x
 cmake --build .
 # Install compiled library
 sudo make install
+# or
+sudo ninja install
+```
+
+## Install {fmt}
+{fmt} is a C++ library that was added to C++23 standard implementation for `std::format`, but it also works on earlier versions of C++. To install it on your machine, you must build it from source, follow instructions on this [page](https://fmt.dev/latest/usage.html#building-the-library).
+
+Example Shell Commands (⚠️may not work on your machine, think before executing):
+```shell
+# Clone GitHub repository
+git clone git@github.com:fmtlib/fmt.git
+cd fmt
+# Create build folder
+mkdir -p build && cd build
+# CMake build
+cmake  ..
+# Build with make or ninja
+cmake --build .
+# Install compiled library
+sudo make install
+# or
+sudo ninja install
 ```
