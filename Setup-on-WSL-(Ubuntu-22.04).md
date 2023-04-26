@@ -38,7 +38,7 @@ Example Shell Commands (⚠️may not work on your machine, think before executi
 wget https://developer.download.nvidia.com/compute/cuda/repos/wsl-ubuntu/x86_64/cuda-keyring_1.0-1_all.deb
 sudo dpkg -i cuda-keyring_1.0-1_all.deb
 sudo apt-get update
-sudo apt-get install cuda
+sudo apt-get install cuda-11-8
 ```
 
 ## Install cuDNN 8.6.0
