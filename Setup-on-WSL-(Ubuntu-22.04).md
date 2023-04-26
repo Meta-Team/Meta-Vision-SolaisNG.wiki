@@ -30,6 +30,8 @@ sudo apt-get install libzbar-dev libzbar0
 
 To install CUDA 12.1 on Ubuntu 22.04, follow the instructions on [NVIDIA's website](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html).
 
+**Important Note**: CUDA on WSL Ubuntu 22.04 is different from CUDA on Ubuntu 22.04, please notice the difference.
+
 **Note**: It is advised to use network repo method for WSL installation as it's much 
 simpler than the local repo method. 
 
@@ -41,9 +43,16 @@ sudo apt-get update
 sudo apt-get install cuda-11-8
 ```
 
+After installation, add these lines to the end of `.zshrc` or `.bashrc`:
+```shell
+export PATH=/usr/local/cuda-11.8/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-11.8/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+```
+
 ## Install cuDNN 8.6.0
 
-To install cuDNN 8.6.0 on Ubuntu 22.04, follow the instructions on [NVIDIA's website](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html).
+To install cuDNN 8.6.0 on Ubuntu 22.04, follow the instructions on [NVIDIA's website](https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html). 
 
 **Note**: Network repo method doesn't work for cuDNN on WSL. Use local repo method 
 instead.
