@@ -12,6 +12,9 @@ Before proceeding with the setup, ensure that you have the following:
 ## Force Recovery
 Set Jetson Orin Nano into Force Recovery mode by simply connecting `FC REC` pin with `GND` pin (these pins are right below the Jetson Orin Nano core module). This can be done with a jumper cap or simply a wire but ensure stable connection otherwise you may break the device.
 
+![微信图片_20230427115706](https://user-images.githubusercontent.com/20547034/234755994-aab5c244-afc1-4b51-ab31-313475911541.jpg)
+
+
 Then connect Jetson to your computer with USB Type-C wire and power on Jetson with DC Adapter. You should be able to see a new USB device named `APX` with `lsusb`.
 
 ## SDK
