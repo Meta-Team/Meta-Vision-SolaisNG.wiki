@@ -57,7 +57,7 @@ sudo apt-get install libzbar-dev libzbar0
 
 ```shell
 # Clone GitHub repository
-git clone git@github.com:fmtlib/fmt.git
+git clone https://github.com/fmtlib/fmt.git
 cd fmt
 # Create build folder
 mkdir -p build && cd build
