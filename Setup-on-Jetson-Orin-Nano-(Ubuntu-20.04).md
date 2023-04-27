@@ -70,3 +70,11 @@ sudo make install
 # or
 sudo ninja install
 ```
+
+## Install spdlog
+```shell
+git clone https://github.com/gabime/spdlog.git
+cd spdlog && mkdir build && cd build
+cmake .. -DSPDLOG_FMT_EXTERNAL=ON && make -j16 
+sudo make install
+```
