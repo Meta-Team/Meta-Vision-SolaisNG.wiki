@@ -25,16 +25,12 @@ Execute `sdkmanager` in bash to start GUI interface. Then follow the instruction
 # After Flashing
 ## Install CMake 3.25.3
 ```shell
-sudo apt remove --purge cmake
-sudo snap install cmake --channel=3.25/stable --classic
-```
-
-### Add `/snap/bin` to `PATH`
-```shell
-# If you're using bash
-echo 'export PATH="/snap/bin:$PATH"' >> ~/.bashrc
-# If you're using zsh
-echo 'export PATH="/snap/bin:$PATH"' >> ~/.zshrc
+wget https://github.com/Kitware/CMake/releases/download/v3.25.3/cmake-3.25.3.tar.gz
+tar xvf cmake-3.25.3.tar.gz
+cd cmake-3.25.3
+./bootstrap --parallel=16
+make -j16
+sudo make install
 ```
 
 ## Install Protobuf
