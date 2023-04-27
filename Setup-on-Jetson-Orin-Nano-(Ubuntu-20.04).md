@@ -33,6 +33,11 @@ make -j16
 sudo make install
 ```
 
+**Note**: If you encounter error that `openssl` is not found, run this command:
+```shell
+sudo apt install libssl-dev
+```
+
 ## Install Protobuf
 
 ```shell
