@@ -53,3 +53,20 @@ sudo apt install libboost-all-dev
 ```shell
 sudo apt-get install libzbar-dev libzbar0
 ```
+## Install {fmt}
+
+```shell
+# Clone GitHub repository
+git clone git@github.com:fmtlib/fmt.git
+cd fmt
+# Create build folder
+mkdir -p build && cd build
+# CMake build
+cmake  ..
+# Build with make or ninja
+cmake --build .
+# Install compiled library
+sudo make install
+# or
+sudo ninja install
+```
