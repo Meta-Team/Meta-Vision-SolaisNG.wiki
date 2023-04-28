@@ -123,3 +123,9 @@ sudo make install
 # or
 sudo ninja install
 ```
+
+## Further Note on MinGW
+If you have installed MinGW on Windows, be sure to add the following line to the end of your `.bashrc` or `.zshrc`. You should change the path accordingly if you installed MinGW in a different path.
+```shell
+export PATH=${PATH//:\/mnt\/c\/msys64\/mingw64\/bin:/}
+```
