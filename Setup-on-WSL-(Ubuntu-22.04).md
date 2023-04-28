@@ -2,10 +2,14 @@
 However, most of the parts are identical between different versions of Ubuntu, so the following steps should possibly 
 also work on Ubuntu 18.04 and 20.04.
 
-## Install CMake
-
+## Install CMake 3.25.3
 ```shell
-sudo apt install cmake
+wget https://github.com/Kitware/CMake/releases/download/v3.25.3/cmake-3.25.3.tar.gz
+tar xvf cmake-3.25.3.tar.gz
+cd cmake-3.25.3
+./bootstrap --parallel=16
+make -j16
+sudo make install
 ```
 
 ## Install Boost
