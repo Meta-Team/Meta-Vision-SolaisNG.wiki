@@ -54,7 +54,7 @@ sudo apt install libboost-all-dev
 sudo apt-get install libzbar-dev libzbar0
 ```
 ## Install {fmt}
-
+*Note*: This section is no longer required since we've introduced CMake Package Manager.
 ```shell
 # Clone GitHub repository
 git clone https://github.com/fmtlib/fmt.git
@@ -72,6 +72,7 @@ sudo ninja install
 ```
 
 ## Install spdlog
+*Note*: This section is no longer required since we've introduced CMake Package Manager.
 ```shell
 git clone https://github.com/gabime/spdlog.git
 cd spdlog && mkdir build && cd build
