@@ -109,6 +109,8 @@ sudo ninja install
 ```
 
 ## Install {fmt}
+*Note*: This section is no longer required since we've introduced CMake Package Manager.
+
 {fmt} is a C++ library that was added to C++20 standard implementation for `std::format`, but it also works on earlier versions of C++. To install it on your machine, you must build it from source, follow instructions on this [page](https://fmt.dev/latest/usage.html#building-the-library).
 
 Example Shell Commands (⚠️may not work on your machine, think before executing):
@@ -129,6 +131,7 @@ sudo ninja install
 ```
 
 ## Install spdlog
+*Note*: This section is no longer required since we've introduced CMake Package Manager.
 ```shell
 git clone https://github.com/gabime/spdlog.git
 cd spdlog && mkdir build && cd build
