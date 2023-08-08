@@ -23,4 +23,8 @@ Download and install NVIDIA's SDK Manager on [SDK Manager | NVIDIA Developer](ht
 Execute `sdkmanager` in bash to start GUI interface. Then follow the instruction on [NVIDIA's document](https://docs.nvidia.com/sdk-manager/index.html).
 
 # After Flashing
-## Install ROS2
+## Install ROS2 Humble
+A complete guide for installing ROS2 (Humble) can be found in ROS's [documentation](http://docs.ros.org/en/humble/Installation/Alternatives/Ubuntu-Development-Setup.html). Note that trying to install ROS2 in precompiled binary version won't work for Jetson Orin Nano since it uses Ubuntu 20.04.
+
+## Install Dependent ROS2 Packages
+This project utilizes a wide range of ROS2 packages hosted on [ROS Index](https://index.ros.org/). For precompiled binary version, these packages can be installed with `rosdep`. But for source install version, you need to find their checkout URI and clone them into `src` folder inside your ROS2 workspace.
