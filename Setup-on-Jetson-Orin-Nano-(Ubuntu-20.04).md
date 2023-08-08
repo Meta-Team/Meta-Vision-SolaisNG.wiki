@@ -28,3 +28,19 @@ A complete guide for installing ROS2 (Humble) can be found in ROS's [documentati
 
 ## Install Dependent ROS2 Packages
 This project utilizes a wide range of ROS2 packages hosted on [ROS Index](https://index.ros.org/). For precompiled binary version, these packages can be installed with `rosdep`. But for source install version, you need to find their checkout URI and clone them into `src` folder inside your ROS2 workspace.
+
+# A Quick Note on ROS2 Development
+Different from conventional C++ project development. ROS2 development usually involves a ROS2 workspace folder with folder structure like this:
+```
+ros_ws/
+├── build
+├── install
+├── log
+└── src/
+    ├── ROS_Pkg1/
+    │   └── ...
+    ├── ROS_Pkg2/
+    │   └── ...
+    └── ...
+```
+To build the entire project, you simply need to execute `colcon build`, it will search for `CMakeLists.txt` recursively and compile all the ROS2 packages in the workspace for you.
